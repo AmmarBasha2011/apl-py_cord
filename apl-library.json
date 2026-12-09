@@ -1,20 +1,20 @@
 {
-  "name": "py_cord",
-  "package": "py-cord",
-  "version": "1.0.0",
-  "title": "مكتبة py_cord — مكتبة discord للغة APL للغة APL",
-  "description": "مكتبة discord للغة APL. كلمات عربية للغة APL تلف حزمة discord.",
-  "entry": "py_cord_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py-cord"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py_cord"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py_cord"
+ "name": "py_cord",
+ "package": "py-cord",
+ "version": "1.0.0",
+ "title": "مكتبة py_cord للغة APL",
+ "description": "مكتبة discord للغة APL. كلمات عربية للغة APL تلف حزمة discord.",
+ "entry": "py_cord_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py-cord"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py_cord"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py_cord"
 }
